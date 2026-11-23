@@ -8,7 +8,7 @@ citekey: "bankan2021overexpression"
 zotero-key: NP3WWBXB
 authors: ["Nagaraju Bankan", "Fathimunnisa Koka", "Rajagopalan Vijayaraghavan", "Sreekanth Reddy Basireddy", "Selvaraj Jayaraman"]
 concepts: []
-citations: 20
+citations: 22
 ---
 # Overexpression of the adeB Efflux Pump Gene in Tigecycline-Resistant Acinetobacter baumannii Clinical Isolates and Its Inhibition by (+)Usnic Acid as an Adjuvant
 

@@ -8,7 +8,7 @@ citekey: "palica2023aminophosphonate"
 zotero-key: LIHBTYIG
 authors: ["Katarzyna Palica", "Fritz Deufel", "Susann Skagseth", "Gabriela Paula Di Santo Metzler", "Johannes Thoma", "Anna Andersson Rasmussen", "Arto Valkonen", "Per Sunnerhagen", "Hanna-Kirsti S. Leiros", "Hanna Andersson", "Mate Erdelyi"]
 concepts: []
-citations: 10
+citations: 12
 ---
 # α-Aminophosphonate inhibitors of metallo-β-lactamases NDM-1 and VIM-2
 
