@@ -1,6 +1,6 @@
-# Week 47 · Mon 16 Nov – Sun 22 Nov 2026
+# Week 48 · Mon 23 Nov – Sun 29 Nov 2026
 
-*Prepared 2026-11-22 19:53 UTC by the weekly-review job. Verdicts are made with pi — nothing here is decided.*
+*Prepared 2026-11-29 20:44 UTC by the weekly-review job. Verdicts are made with pi — nothing here is decided.*
 
 ## The week in numbers
 
@@ -12,12 +12,12 @@
 *No entries this week. That is data, not a failure.*
 ## What slipped
 
-- Print logbook for guide — Logbook in the app — due 2026-09-18 (65 days late)
-- Create GitHub repo + connect remote — due 2026-09-20 (63 days late)
-- Create Zotero account + Better BibTeX — due 2026-09-20 (63 days late)
-- Weekly review — 30 min verdict session — due 2026-09-20 (63 days late)
-- Record attendance — workstation 9–5 — due 2026-09-29 (54 days late)
-- Check conference tracker — due 2026-10-01 (52 days late)
+- Print logbook for guide — Logbook in the app — due 2026-09-18 (72 days late)
+- Create GitHub repo + connect remote — due 2026-09-20 (70 days late)
+- Create Zotero account + Better BibTeX — due 2026-09-20 (70 days late)
+- Weekly review — 30 min verdict session — due 2026-09-20 (70 days late)
+- Record attendance — workstation 9–5 — due 2026-09-29 (61 days late)
+- Check conference tracker — due 2026-10-01 (59 days late)
 
 ## Open questions (0)
 
@@ -46,11 +46,12 @@
 
 ## Ritual conformance (last 12 weeks)
 
-- **Review ran 10/12 weeks** · on schedule 0/10 (schedule: Sunday 12:30 UTC / 18:00 IST)
+- **Review ran 11/12 weeks** · on schedule 0/11 (schedule: Sunday 12:30 UTC / 18:00 IST)
 
 | Week | Ran | When (UTC) | On schedule |
 |---|---|---|---|
-| 2026-W47 | no | — | — |
+| 2026-W48 | no | — | — |
+| 2026-W47 | yes | 2026-11-22 19:53 | no (manual?) |
 | 2026-W46 | yes | 2026-11-15 18:59 | no (manual?) |
 | 2026-W45 | yes | 2026-11-08 17:59 | no (manual?) |
 | 2026-W44 | yes | 2026-11-01 17:59 | no (manual?) |
@@ -61,7 +62,6 @@
 | 2026-W39 | yes | 2026-09-27 17:06 | no (manual?) |
 | 2026-W38 | yes | 2026-09-20 16:19 | no (manual?) |
 | 2026-W37 | yes | 2026-09-14 20:02 | no (manual?) |
-| 2026-W36 | no | — | — |
 
 - **Logging gaps** (2026-09-10 – 2026-09-23, 4 days logged, 3 gaps): 1x 1-day · 0x 2–3-day · 1x 4–7-day · 1x 8+-day
 - Longest gap: **8 days** (Fri 11 Sep -> Sat 19 Sep)
