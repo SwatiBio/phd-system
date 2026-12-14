@@ -8,7 +8,7 @@ citekey: "amudhan2011oxa"
 zotero-key: 8UITQUXD
 authors: ["Sm Amudhan", "U Sekar", "K Arunagiri", "B Sekar"]
 concepts: []
-citations: 81
+citations: 80
 ---
 # OXA beta-lactamase-mediated carbapenem resistance in Acinetobacter baumannii
 
