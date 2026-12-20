@@ -1,6 +1,6 @@
-# Week 51 · Mon 14 Dec – Mon 14 Dec 2026
+# Week 51 · Mon 14 Dec – Sun 20 Dec 2026
 
-*Prepared 2026-12-14 03:53 UTC by the weekly-review job. Verdicts are made with pi — nothing here is decided.*
+*Prepared 2026-12-20 17:25 UTC by the weekly-review job. Verdicts are made with pi — nothing here is decided.*
 
 ## The week in numbers
 
@@ -12,12 +12,12 @@
 *No entries this week. That is data, not a failure.*
 ## What slipped
 
-- Print logbook for guide — Logbook in the app — due 2026-09-18 (87 days late)
-- Create GitHub repo + connect remote — due 2026-09-20 (85 days late)
-- Create Zotero account + Better BibTeX — due 2026-09-20 (85 days late)
-- Weekly review — 30 min verdict session — due 2026-09-20 (85 days late)
-- Record attendance — workstation 9–5 — due 2026-09-29 (76 days late)
-- Check conference tracker — due 2026-10-01 (74 days late)
+- Print logbook for guide — Logbook in the app — due 2026-09-18 (93 days late)
+- Create GitHub repo + connect remote — due 2026-09-20 (91 days late)
+- Create Zotero account + Better BibTeX — due 2026-09-20 (91 days late)
+- Weekly review — 30 min verdict session — due 2026-09-20 (91 days late)
+- Record attendance — workstation 9–5 — due 2026-09-29 (82 days late)
+- Check conference tracker — due 2026-10-01 (80 days late)
 
 ## Open questions (0)
 
@@ -46,11 +46,11 @@
 
 ## Ritual conformance (last 12 weeks)
 
-- **Review ran 10/12 weeks** · on schedule 0/10 (schedule: Sunday 12:30 UTC / 18:00 IST)
+- **Review ran 11/12 weeks** · on schedule 0/11 (schedule: Sunday 12:30 UTC / 18:00 IST)
 
 | Week | Ran | When (UTC) | On schedule |
 |---|---|---|---|
-| 2026-W51 | no | — | — |
+| 2026-W51 | yes | 2026-12-14 03:53 | no (manual?) |
 | 2026-W50 | no | — | — |
 | 2026-W49 | yes | 2026-12-06 20:45 | no (manual?) |
 | 2026-W48 | yes | 2026-11-29 20:44 | no (manual?) |
