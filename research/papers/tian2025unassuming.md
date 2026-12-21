@@ -8,7 +8,7 @@ citekey: "tian2025unassuming"
 zotero-key: 4MNGQCWW
 authors: ["Hongqiao Tian", "Junlin Lu", "Fangrong Liang", "Haiyan Ding", "Chaojiang Xiao"]
 concepts: []
-citations: 14
+citations: 15
 ---
 # Unassuming Lichens: Nature’s Hidden Antimicrobial Warriors
 
